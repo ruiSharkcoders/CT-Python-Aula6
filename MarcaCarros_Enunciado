@@ -1,0 +1,26 @@
+O programa deve perguntar ao utilizador:
+
+A marca do carro que deseja consultar
+Classificar a marca de acordo com a tabela:
+
+    Ford, Chevrolet, Dodge: Americana
+    Honda, Toyota, Suzuki: Asiática
+    Peugeot, Citroën, BMW: Europeia
+
+Se a marca não estiver na lista, mostrar: "Desculpa! [marca] não consta na nossa Base de Dados."
+
+Exemplo de execução
+Entrada:
+    Marca: Ford
+Saída:
+    Ford é Americana
+
+Entrada:
+    Marca: Toyota
+Saída:
+    Toyota é Asiática
+
+Entrada:
+    Marca: Fiat
+Saída:
+    Desculpa! Fiat não consta na nossa Base de Dados.

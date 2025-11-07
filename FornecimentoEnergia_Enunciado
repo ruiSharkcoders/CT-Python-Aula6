@@ -1,0 +1,30 @@
+Escreve um programa em Python que calcule o preço a pagar pelo fornecimento de energia elétrica.
+
+O programa deve perguntar ao utilizador:
+
+Quantos kWh foram consumidos
+
+O tipo de instalação(R para Residencial,C para Comercial,I para Industrial)
+
+Calcular o preço a pagar de acordo com a tabela:
+        Residencial (R)             Comercial (C)                   Industrial (I)
+
+    Até 500 kWh: 0,40 €/kWh         Até 1000 kWh: 0,55 €/kWh        Até 5000 kWh: 0,55 €/kWh
+
+    Acima de 500 kWh: 0,65 €/kWh    Acima de 1000 kWh: 0,60 €/kWh   Acima de 5000 kWh: 0,60 €/kWh
+
+Mostrar o preço a pagar, arredondado para 2 casas decimais.
+
+Indicar também se o consumo foi normal ou elevado:
+    Residencial: elevado se > 500 kWh;  Comercial: elevado se > 1000 kWh;   Industrial: elevado se > 5000 kWh
+
+Se o utilizador escrever um tipo de instalação inválido, mostrar: "Tipo de instalação inválido!"
+
+Exemplo de execução
+
+Entrada:
+    Consumo: 600 kWh
+    Tipo: Residencial
+Saída:
+    Preço a pagar: 390,00 €
+    Aviso: Consumo elevado

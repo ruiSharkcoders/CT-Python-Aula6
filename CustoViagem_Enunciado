@@ -1,0 +1,32 @@
+Escreve um programa em Python que calcule o custo total de uma viagem.
+
+O programa deve perguntar ao utilizador:
+
+A distância da viagem em quilómetros
+O meio de transporte (1 para Carro, 2 para Comboio, 3 para Avião)
+A quantidade de pessoas que vão viajar
+Calcular o custo total de acordo com o preço por quilómetro:
+    Carro (1): 0,50 €/km
+    Comboio (2): 0,30 €/km
+    Avião (3): 1,00 €/km
+
+Supondo que um carro tem 5 lugares, caso o numero de pessoas seja superior a 5,
+vao ser necessarios 2 carros. O mesmo nao se aplica para o comboio e avião.
+
+Mostrar o custo total da viagem, incluindo: distância, preço por km,
+quantidade de pessoas e custo total.
+
+Se o utilizador escolher uma opção inválida para o meio de transporte,
+mostrar: "Opção inválida. O custo não será calculado corretamente."
+
+Exemplo de execução
+Entrada:
+    Distância: 100 km
+    Meio de transporte: 1
+    Pessoas: 3
+
+Saída:
+    Distância: 100 km
+    Preço por km: 0,50 €
+    Quantidade de pessoas: 3
+    Custo Total da Viagem: 150,00 €

@@ -1,0 +1,16 @@
+O programa deve perguntar ao utilizador:
+
+O ano de nascimento do atleta
+Calcular a idade do atleta com base no ano atual e mostrar a categoria a que pertence de acordo com a tabela:
+
+Até 9 anos: Base Mirim
+10 a 14 anos: Base Infantil
+15 a 19 anos: Base Junior
+20 a 25 anos: Base Senior
+Mais de 25 anos: Base Master
+
+Exemplo de execução
+Entrada:
+    Ano de nascimento: 2010
+Saída:
+    Este atleta é da base Infantil
